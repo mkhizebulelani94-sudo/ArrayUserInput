@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#6A85B6"
+        >
+
+    </LinearLayout>
+    <!-- Glass Card -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:layout_gravity="center"
+        android:padding="24dp"
+        android:background="#80FFFFFF"
+        android:elevation="10dp" >
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Array Analyser"
+        android:textSize="30dp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold|italic"
+        android:fontFamily="sans-serif-black" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Performing Operation on Arrays"
+        android:textSize="14sp"
+        android:textColor="#EEEEEE"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Input Field -->
+    <EditText
+        android:id="@+id/editInput"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="e,g. 70,85,60"
+        android:textColor="#FFFFFF"
+        android:background="#40FFFFFF"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_marginBottom="15dp" />
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Calculate"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#5C6BC0"
+        android:elevation="6dp"
+        android:layout_marginBottom="15dp" />
+
+    <!-- Output -->
+    <TextView
+        android:id="@+id/txtOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Result will appear here"
+        android:textSize="18dp"
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+</FrameLayout>
